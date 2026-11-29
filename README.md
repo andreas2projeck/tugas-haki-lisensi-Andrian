@@ -24,7 +24,7 @@ C. Pemilihan Lisensi Distribusi
 
 MIT License
 
-Copyright (c) 2026 Nisa Nurjanah
+Copyright (c) 2026 Muhammad Andrian Ramadhan 
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
